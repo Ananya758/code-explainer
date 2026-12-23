@@ -10,8 +10,8 @@ Paste Python code to get an explanation, likely bugs, fixes and test cases.
 3. Start the app: `streamlit run app.py`
 
 ## Testing
-The bug was identified in 17 of 17 small test programs that got a response.
-The remaining tests are pending.
+The planted bug was identified in 18 of 19 small buggy programs that got a response.
+It missed a duplicate-value case. One buggy program and five correct programs are still untested.
 
 ## Limitations
 - Python only
