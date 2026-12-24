@@ -12,6 +12,8 @@ Reply with JSON only, using these keys:
 "bugs": list of objects with "line", "problem", "fix" (empty list if none),
 "tests": list of strings, each a test case with its expected output.
 
+Check edge cases such as duplicate values, empty input and negative numbers.
+
 Code with line numbers:
 """
 
