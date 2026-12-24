@@ -2,6 +2,9 @@
 
 Paste Python code to get an explanation, likely bugs, fixes and test cases.
 
+## Screenshot
+![App showing a detected bug](screenshot.png)
+
 **Built with:** Python, Streamlit, Gemini API
 
 ## How to run
